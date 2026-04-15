@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-deep: #0b0f14;
+  --bg-panel: #12181f;
+  --border: #1e293b;
+  --accent: #34d399;
+  --accent-dim: #059669;
+}
+
+body {
+  color: #e2e8f0;
+  background: linear-gradient(165deg, #0b0f14 0%, #0f172a 45%, #0b1220 100%);
+  min-height: 100vh;
+}
+
+/* subtle scrollbar */
+* {
+  scrollbar-color: #334155 var(--bg-deep);
+  scrollbar-width: thin;
+}
